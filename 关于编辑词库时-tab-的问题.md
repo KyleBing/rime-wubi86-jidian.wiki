@@ -17,3 +17,4 @@
 
 这里需要配置一下，因为默认情况下，它是以空格代替 `tab` 的
 
+![sublime-export-tab](https://user-images.githubusercontent.com/12215982/71498650-20e15600-2898-11ea-91f6-b7b2f64426eb.png)
