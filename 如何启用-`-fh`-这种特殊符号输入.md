@@ -1,4 +1,6 @@
 > 2021-09-22
+
+## 需要修改的配置
 需要配置 schema 文件的两个地方 `punctuator` `recognizer`
 
 ```yaml
@@ -13,6 +15,8 @@ recognizer:
     punct: "^/([0-9]+[a-z]*|[a-z]+)$"
 ```
 
+
+## 例子
 这样设置之后，就可以使用输入法自带的一些标点，不是基于码表的，如：
 
 注音
@@ -35,6 +39,7 @@ recognizer:
 <img width="350" src="https://user-images.githubusercontent.com/12215982/134291069-5f525041-283c-483b-acce-82c70cc3351d.jpg"/>
 
 
+## 其它
 这样做会影响自定义标点的输入：
 标点的输入，Rime 输入法默认情况下会对应好多，比如
 
