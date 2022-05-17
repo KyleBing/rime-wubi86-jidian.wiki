@@ -3,7 +3,7 @@
 > <kbd>tab</kbd>键就是键盘上 <kbd>Q</kbd> 键左边那个键，按下这个键的时候输入到文本的应该是 <kbd>tab</kbd>， 但很多编辑器为了满足开发的需求，默认都是以空格替代 <kbd>tab</kbd> 的，就是说你按 <kbd>tab</kbd> 的时候有时候输入的其实是空格。
 
 
-## 推荐用 `sublimeText` 或 `TextMate` 编辑器编辑词库
+## 推荐用 `sublimeText` 或 `TextMate` 或 `VSCode` 编辑器编辑词库
 
 ### 如何查看词条中间是不是 <kbd>tab</kbd> ？
 1. 按 `commond + f` 调出搜索
