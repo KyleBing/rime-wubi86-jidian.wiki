@@ -28,7 +28,7 @@
 以上面的设备为例，最完美的位置就是 仓输入法 在 `iCloud` 上的配置文件夹
 
 ```bash
-/Users/{你的用户名}/Library/Mobile Documents/iCloud~dev~fuxiao~app~hamsterapp/Documents/RIME/Rime
+~/Library/Mobile Documents/iCloud~dev~fuxiao~app~hamsterapp/Documents/RIME/Rime
 ```
 
 ## 三、各个平台分别如何访问到这个位置：
@@ -53,18 +53,18 @@
 由于 macOS 上的 `鼠须管` 的配置文件夹是固定的，就是下面这个位置
 
 ```bash
-/Users/{你的用户名}/Library/Rime
+~/Library/Rime
 ```
 
 而要同步的码表的位置在 
 
 ```bash
-/Users/{你的用户名}/Library/Mobile Documents/iCloud~dev~fuxiao~app~hamsterapp/Documents/RIME/Rime
+~/Library/Mobile Documents/iCloud~dev~fuxiao~app~hamsterapp/Documents/RIME/Rime
 ```
 
 所以我们就需要操作一下，将 `仓输入法` 码表目录映射到 `鼠须管` 的码表目录上去，这个操作就相当于将 `仓输入法` 的目录替换掉了 `鼠须管` 的码表目录。
 
-当鼠须管再去访问 `/Users/{你的用户名}/Library/Rime` 这个目录时，就会直接访问 `/Users/{你的用户名}/Library/Mobile Documents/iCloud~dev~fuxiao~app~hamsterapp/Documents/RIME/Rime` 里的内容。
+当鼠须管再去访问 `~/Library/Rime` 这个目录时，就会直接访问 `~/Library/Mobile Documents/iCloud~dev~fuxiao~app~hamsterapp/Documents/RIME/Rime` 里的内容。
 
 <img width="1365" alt="Screenshot 2024-04-25 at 14 50 03" src="https://github.com/KyleBing/rime-wubi86-jidian/assets/12215982/a341657d-60de-4c85-9bae-9bb4fc449161">
 <img width="1365" alt="Screenshot 2024-04-25 at 14 50 12" src="https://github.com/KyleBing/rime-wubi86-jidian/assets/12215982/35f67ff5-a241-40f2-b422-fc3cde676f6c">
@@ -85,19 +85,8 @@
 2. 建立软链接
 
     ```bash
-    ln -s /Users/{你的用户名}/Library/Mobile\ Documents/iCloud~dev~fuxiao~app~hamsterapp/Documents/RIME/Rime /Users/{你的用户名}/Library/Rime
+    ln -s ~/Library/Mobile\ Documents/iCloud~dev~fuxiao~app~hamsterapp/Documents/RIME/Rime ~/Library/Rime
     ```
-
-    > 这里我的用户名是 `kyle`，所以我的就是：
-    >   ```bash
-    >    ln -s /Users/kyle/Library/Mobile\ Documents/iCloud~dev~fuxiao~app~hamsterapp/Documents/RIME/Rime /Users/kyle/Library/Rime
-    >    ```
-    > 如果你不知道你的用户名，可以执行下面的指令（一行是一个指令，输入完成之后按回车执行）
-    > ```bash
-    > cd ~
-    > pwd
-    > ```
-    > 就能看到你的用户名是什么
     
 这样执行完成之后，你的原有 Rime 目录就会变成这样：
 
