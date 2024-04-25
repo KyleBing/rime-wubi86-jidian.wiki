@@ -104,6 +104,8 @@
 
 ### 3. Windows 小狼毫
 
+C:\Users\Administrator\iCloudDrive\iCloud~dev~fuxiao~app~hamsterapp\RIME\Rime
+
 Windows 本身是没有 iCloud 的，所以需要下载一个 iCloud 应用并安装，这里自行百度。
 安装完成并登录之后，在你的资源管理器中就会多出一个名为 `iCloud Drive` 的入口，里面就是整个 iCloud 内容，跟 `macOS` `iOS` 是同步的。
 
