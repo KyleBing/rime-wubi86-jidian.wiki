@@ -112,9 +112,18 @@ Windows 本身是没有 iCloud 的，所以需要下载一个 iCloud 应用并�
 幸运的是 Windows 上的小狼毫是可以指定码表文件夹的，所以，我们就可以将小狼毫的配置目录指定到 iCloud 中的仓输入法配置目录，这个目录是不能手输的。
 
 1. 安装 Windows 版 `iCloud Drive`，并登录。
-2. 找到仓输入法的目录，点击地址栏复制它。
+![2024-04-25 16 44 24](https://github.com/KyleBing/rime-wubi86-jidian/assets/12215982/21e3a893-9bb2-4010-bd61-b3ceaefc7525)
+
+2. 找到仓输入法的目录，点击地址栏复制它（注意：这里显示的路径和实际的不太一样，所以需要点击地址栏复制它）。
+![2024-04-25 16 41 11](https://github.com/KyleBing/rime-wubi86-jidian/assets/12215982/05ab9363-316a-461a-88a3-56eb0ddf2bda)
+![2024-04-25 16 41 04](https://github.com/KyleBing/rime-wubi86-jidian/assets/12215982/fb90e980-b8db-4284-9fdb-221e3189997b)
+
 3. 右击小狼毫输入法图标，选择 `程序文件夹`
+![2024-04-25 16 40 23](https://github.com/KyleBing/rime-wubi86-jidian/assets/12215982/7516de2f-210b-4b9f-b728-9f7d11800203)
+
 4. 里面有一个名为 `WeaselSetup.exe` 的程序，双击运行它，就会看到里面有可以设置用户文件夹的地方。将上一步复制的地址贴到里面，保存即可。
+![2024-04-25 16 40 41](https://github.com/KyleBing/rime-wubi86-jidian/assets/12215982/062da4c0-790b-4ab6-817d-dd9d6f56364a)
+
 5. 小狼毫 -> 部署
 6. 完成
 
