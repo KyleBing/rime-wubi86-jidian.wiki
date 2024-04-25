@@ -1,4 +1,5 @@
-![rime](https://github.com/KyleBing/rime-wubi86-jidian/assets/12215982/221203d7-a7c0-4995-9530-b4970097a812)
+
+![banner](https://github.com/KyleBing/rime-wubi86-jidian/assets/12215982/0d448e5c-3484-4ee4-b7cf-dc32f7ee4fba)
 
 
 
