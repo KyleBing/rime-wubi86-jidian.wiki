@@ -99,10 +99,10 @@
 
 ### 3. Windows 小狼毫
 
-Windows 本身是没有 iCloud 的，所以需要下载一个 iCloud 应用并安装，这里自行百度。
+Windows 本身是没有 iCloud 的，所以需要下载一个 iCloud Drive 应用并安装，这里自行百度。
 安装完成并登录之后，在你的资源管理器中就会多出一个名为 `iCloud Drive` 的入口，里面就是整个 iCloud 内容，跟 `macOS` `iOS` 是同步的。
 
-幸运的是 Windows 上的小狼毫是可以指定码表文件夹的，所以，我们就可以将小狼毫的配置目录指定到 iCloud 中的仓输入法配置目录，这个目录是不能手输的。
+幸运的是 Windows 上的小狼毫是可以指定码表文件夹的，所以，我们就可以将小狼毫的配置目录指定到 iCloud 中的仓输入法配置目录。
 
 1. 安装 Windows 版 `iCloud Drive`，并登录。  
     ![2024-04-25 16 44 24](https://github.com/KyleBing/rime-wubi86-jidian/assets/12215982/21e3a893-9bb2-4010-bd61-b3ceaefc7525)
