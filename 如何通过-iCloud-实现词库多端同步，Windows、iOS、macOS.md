@@ -117,6 +117,7 @@ Windows 本身是没有 iCloud 的，所以需要下载一个 iCloud Drive 应�
     ![2024-04-25 16 40 23](https://github.com/KyleBing/rime-wubi86-jidian/assets/12215982/7516de2f-210b-4b9f-b728-9f7d11800203)
 
 4. 里面有一个名为 `WeaselSetup.exe` 的程序，双击运行它，就会看到里面有可以设置用户文件夹的地方。将上一步复制的地址贴到里面，保存即可。  
+    ![2024-04-25 16 40 11](https://github.com/KyleBing/rime-wubi86-jidian/assets/12215982/1fcaed6f-eca7-42ed-8e86-2847c18a9ba9)
     ![2024-04-25 16 40 41](https://github.com/KyleBing/rime-wubi86-jidian/assets/12215982/062da4c0-790b-4ab6-817d-dd9d6f56364a)
 
 5. 小狼毫 -> 部署
